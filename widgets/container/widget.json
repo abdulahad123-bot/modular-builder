@@ -1,0 +1,22 @@
+{
+  "$schema": "modular-builder-widget-1",
+  "name": "container",
+  "title": "Container",
+  "icon": "layout",
+  "category": "layout",
+  "supports": {
+    "children": true,
+    "classes": true,
+    "customCss": true,
+    "visibility": true,
+    "dynamic": []
+  },
+  "props": {
+    "tag": {
+      "type": "select",
+      "label": "HTML Tag",
+      "default": "div",
+      "options": ["div", "section", "article", "main", "aside", "header", "footer"]
+    }
+  }
+}
