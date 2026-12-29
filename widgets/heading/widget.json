@@ -1,0 +1,32 @@
+{
+  "$schema": "modular-builder-widget-1",
+  "name": "heading",
+  "title": "Heading",
+  "icon": "heading",
+  "category": "basic",
+  "supports": {
+    "children": false,
+    "classes": true,
+    "customCss": true,
+    "visibility": true,
+    "dynamic": ["text"]
+  },
+  "props": {
+    "text": {
+      "type": "text",
+      "label": "Heading Text",
+      "default": "Add your heading here"
+    },
+    "tag": {
+      "type": "select",
+      "label": "HTML Tag",
+      "default": "h2",
+      "options": ["h1", "h2", "h3", "h4", "h5", "h6", "div", "span", "p"]
+    },
+    "link": {
+      "type": "url",
+      "label": "Link URL",
+      "default": ""
+    }
+  }
+}
